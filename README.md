@@ -1,2 +1,1 @@
-# znarF-zenemiJ
-Aprendendo programação.
+Aprendendo programação
